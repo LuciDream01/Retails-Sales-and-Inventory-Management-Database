@@ -1,0 +1,53 @@
+USE RetailManagementDB;
+GO
+
+INSERT INTO Categories VALUES
+(1001, 'Processors'),
+(1002, 'Graphics Cards');
+GO
+
+INSERT INTO Products VALUES
+(2001, 1001, 'AMD Ryzen 5 5600', 5995.00, 25),
+(2002, 1001, 'AMD Ryzen 7 5700X', 9995.00, 15),
+(2003, 1001, 'AMD Ryzen 5 7600', 11995.00, 20),
+(2004, 1001, 'Intel Core i5-12400F', 7495.00, 30),
+(2005, 1001, 'Intel Core i7-13700K', 21995.00, 10),
+(2006, 1002, 'NVIDIA RTX 3050', 12995.00, 25),
+(2007, 1002, 'NVIDIA RTX 4060', 18995.00, 15),
+(2008, 1002, 'NVIDIA RTX 4070', 34995.00, 8),
+(2009, 1002, 'AMD Radeon RX 6600', 11995.00, 20),
+(2010, 1002, 'AMD Radeon RX 7600', 16995.00, 12);
+GO
+
+INSERT INTO Customers VALUES
+(3001, 'Juan Dela Cruz', 'juan@example.com'),
+(3002, 'Maria Santos', 'maria@example.com'),
+(3003, 'John Reyes', 'john@example.com'),
+(3004, 'Angela Garcia', 'angela@example.com'),
+(3005, 'Mark Mendoza', 'mark@example.com');
+GO
+
+INSERT INTO Orders VALUES
+(4001, 3001, '2026-09-01T09:30:00'),
+(4002, 3002, '2026-09-03T10:15:00'),
+(4003, 3003, '2026-09-05T13:45:00'),
+(4004, 3001, '2026-09-10T14:20:00'),
+(4005, 3004, '2026-09-15T11:30:00'),
+(4006, 3005, '2026-10-01T15:10:00'),
+(4007, 3002, '2026-10-04T09:45:00'),
+(4008, 3003, '2026-10-08T16:30:00'),
+(4009, 3004, '2026-10-12T12:00:00'),
+(4010, 3001, '2026-10-20T10:30:00'),
+(4011, 3005, '2026-11-02T14:15:00'),
+(4012, 3003, '2026-11-05T11:45:00'),
+(4013, 3002, '2026-11-10T13:30:00'),
+(4014, 3005, '2026-11-15T15:45:00'),
+(4015, 3001, '2026-11-25T09:00:00');
+GO
+
+
+SELECT * FROM Categories;
+SELECT * FROM Products;
+SELECT * FROM Customers;
+SELECT * FROM Orders;
+SELECT * FROM OrderDetails;
